@@ -1,4 +1,5 @@
-// Part 1
+// ALB 316.1.1 - DOM Manipulation (Part One)
+// Part 1: Getting Started
 // Menu data structure
 var menuLinks = [
   { text: 'about', href: '/about' },
@@ -44,3 +45,19 @@ console.log(navBar);
 
 // Part 3: Adding Menu Buttons
 
+for (const { text, href } of menuLinks) {
+  const a = document.createElement('a');
+  a.href = href;
+  a.textContent = text;
+  navBar.appendChild(a);
+}
+// Part 4: Adding Interactivity
+
+// // ALB 316.1.1 - DOM Manipulation (Part Two)
+
+const subMenuEl = document.getElementById("sub-menu");
+subMenuEl.style.height = "100%";
+subMenuEl.style.backgroundColor = "var(--sub-menu-bg)"
+subMenuEl.classList.add("flex-around");
+subMenuEl.style.position = "absolute"
+subMenuEl.style.top = "0";
